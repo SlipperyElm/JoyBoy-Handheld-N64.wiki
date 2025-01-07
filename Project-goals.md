@@ -16,6 +16,13 @@
   * Enable users to manage ROM file storage
     * Game meta-data
 
+* Load ROM
+  * Enable loading ROM's stored in SSD storage
+
+* Cartridge detection
+  * Should not prohibit system use
+  * Enable cartridge hot-swapping
+
 * System startup 
   * Boot into JoyBoy system
   * Hides Raspberry Pi functionality from user
