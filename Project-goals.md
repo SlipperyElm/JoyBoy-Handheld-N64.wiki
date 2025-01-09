@@ -37,6 +37,10 @@
   * HDMI
   * USB-C
 
+* Projector
+
+* Haptics
+
 * Multiplayer functionality
   * Enable inter-device connectivity for multiplayer play
  
